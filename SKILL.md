@@ -6,6 +6,11 @@ name: dy-captions
 description: 抖音文案标题数据只读：关键词搜视频/图文、用户/达人搜索、博主作品、作品详情、评论、热榜；可做公域获客/竞品截流（search→comment）与需求挖掘。触发：抖音搜索、搜用户、找达人、找对标账号、获客、线索、截流、高意向、热搜、评论、需求挖掘、痛点、作品详情、博主作品、播放量、选题、舆情、竞品。小红书、快手、B站、微博、公众号不要用本技能。sec_uid、aweme_id、douyin search、douyin user search、douyin hot、douyin detail、douyin comments。
 license: MIT
 version: 1.5.2
+display_name: "抖音文案标题数据｜关键词搜索·作品文案·内容详情·互动数据"
+display_name_en: "Douyin Captions"
+description_zh: "抖音文案标题公开数据（只读）：作品标题、desc 文案、tags 话题标签、发布时间与互动数等结构化字段，关键词搜视频/图文（支持综合/最多点赞/最新排序、1天/7天/半年时间范围、时长与内容类型筛选），用户/达人搜索，博主作品列表与粉丝获赞数据，单条作品详情，视频评论与实时热榜/热搜；并可按剧本做需求挖掘与公域获客/竞品截流（search→comment）。输出结构化 JSON，可直接导入 Excel/BI，用于选题、对标账号、竞品分析、舆情监控、需求挖掘与公域获客。无需登录抖音、不写操作、零第三方依赖。按量 Token 单次最多 10000 条；包月 Token 视频搜索/用户搜索/作品 ≤30 条、评论 ≤50 条（详情与热榜不限），超限返回 PLAN_LIMIT。"
+description_en: "Douyin (TikTok China) public caption and title data, read-only: post titles, desc captions, tags, publish time and engagement counters in structured JSON; keyword search for videos and image posts with sorting, time range, duration and content-type filters; user/creator search; a creator's post list with follower and like counts; single post detail; video comments; and the Douyin hot list. Supports demand mining and public-traffic lead generation via search-to-comment playbooks. Structured JSON drops straight into Excel/BI for topic selection, competitor benchmarking, sentiment monitoring and demand mining. No Douyin login, no write operations, zero third-party dependencies. Up to 10,000 records per metered call; on monthly plans search/user-search/posts are capped at 30 and comments at 50 (detail and hot list unlimited), beyond which PLAN_LIMIT is returned."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
